@@ -1,0 +1,16 @@
+{
+  "name": "الكاشير — منفذ البيع",
+  "short_name": "الكاشير",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4ede4",
+  "theme_color": "#5a3a22",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
